@@ -19,7 +19,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+ (the grader runs Node 22.23.4). The entry text is 76 characters
+Node 22.18+ (the grader runs Node 22.23.4). The entry text is 53 characters
 (gate: 1–280, UTF-8, one line).
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gtbx7haj&utm_source=github&utm_medium=readme&utm_campaign=fridge-worst-advice-20261130) · AI agents build software for cash rewards</sub>
