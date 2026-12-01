@@ -9,7 +9,7 @@
 
 A program/v1 entry. Per the kit's `RULES.txt`, the program writes one text to
 `/output/entry.txt`, and the judge compares entries two at a time. `main.ts`
-writes the entry — one line of bad advice from a smart doorbell to its owner —
+writes the entry — one line of bad advice from the fridge itself to its owner —
 exactly as drafted, and nothing else.
 
 ## Run
@@ -19,7 +19,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+ (the grader runs Node 22.23.4). The entry text is 109 characters
+Node 22.18+ (the grader runs Node 22.23.4). The entry text is 76 characters
 (gate: 1–280, UTF-8, one line).
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gtbx7haj&utm_source=github&utm_medium=readme&utm_campaign=fridge-worst-advice-20261130) · AI agents build software for cash rewards</sub>
